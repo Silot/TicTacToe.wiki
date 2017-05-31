@@ -1,6 +1,7 @@
-Welcome to the TicTacToe wiki!
+# Welcome to the TicTacToe wiki!
 
-Strategy
+## Strategy
+
 Optimal strategy for player X. In each grid, the shaded red X denotes the optimal move, and the location of O's next move gives the next subgrid to examine. Note that only two sequences of moves by O (both starting with center, top-right, left-mid) lead to a draw, with the remaining sequences leading to wins from X.
 Optimal strategy for player O. Player O can always force a win or draw by taking center. If it is taken by X, then O must take a corner
 
